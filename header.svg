@@ -42,8 +42,8 @@
       <text x="46" y="112" fill="#7D8590" font-size="13.5" letter-spacing="2.6">FINANCIAL ENGINEERING · QUANTITATIVE RESEARCH · TRADING SYSTEMS</text>
 
       <text x="46" y="158" fill="#3FB950" font-size="13.5">$</text>
-      <text x="62" y="158" fill="#8B949E" font-size="13.5">strathmore --program=fin-eng --year=3</text>
-      <rect x="352" y="147" width="8" height="14" fill="#3FB950">
+      <text x="62" y="158" fill="#8B949E" font-size="13.5">focus --field=financial-engineering</text>
+      <rect x="336" y="147" width="8" height="14" fill="#3FB950">
         <animate attributeName="opacity" values="1;1;0;0" dur="1.1s" repeatCount="indefinite"/>
       </rect>
 
